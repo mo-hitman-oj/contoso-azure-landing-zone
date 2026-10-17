@@ -1,0 +1,13 @@
+prefix      = "contoso-me"
+environment = "prod"
+location    = "uaenorth"
+
+address_space = ["10.40.0.0/16"]
+
+aks_node_count = 3
+aks_vm_size    = "Standard_D4s_v5"
+
+tags = {
+  owner       = "cloud-platform@contoso.example"
+  cost_center = "CC-4410"
+}
