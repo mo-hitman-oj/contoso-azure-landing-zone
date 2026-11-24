@@ -2,4 +2,4 @@ resource_group_name  = "rg-contoso-tfstate"
 storage_account_name = "stcontosotfstate"
 container_name       = "tfstate"
 key                  = "landing-zone.tfstate"
-access_key           = "FAKE-storage-account-key-for-demo-only=="
+use_azuread_auth     = true

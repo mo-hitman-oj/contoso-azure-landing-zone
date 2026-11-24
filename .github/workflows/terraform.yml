@@ -25,3 +25,8 @@ jobs:
       - run: terraform init -backend=false
       - run: terraform validate
       - run: terraform test
+      - uses: bridgecrewio/checkov-action@v12
+        with:
+          directory: .
+          framework: terraform
+          soft_fail: false

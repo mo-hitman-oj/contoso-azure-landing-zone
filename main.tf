@@ -13,7 +13,7 @@ module "log_analytics" {
   source              = "./modules/log-analytics"
   name                = "log-${local.name}"
   resource_group_name = azurerm_resource_group.core.name
-  location            = "eastus" # workspace quota issue in uaenorth, move back later
+  location            = var.location
   tags                = local.tags
 }
 
